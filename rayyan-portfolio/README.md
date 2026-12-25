@@ -1,4 +1,4 @@
-# Rayyan Ahmed — Personal Portfolio
+# Rayyan Ahmmed — Portfolio
 
 React + TypeScript + Tailwind CSS (Vite). The visual project mockups are illustrative, not actual screenshots. No real links, certificates, work history or outcomes have been invented.
 
